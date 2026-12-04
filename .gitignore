@@ -1,0 +1,4 @@
+students.json
+students.json.tmp
+*.pdb
+*.lib
